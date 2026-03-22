@@ -1,0 +1,35 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#939BA2"
+    android:backgroundTint="#97B8C5"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:padding="20dp">
+
+    <!--  Afficher le Toast -->
+    <Button
+        android:id="@+id/ToastButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="13dp"
+        android:text="@string/toast" />
+
+
+    <!-- Afficher la valeur du compteur -->
+    <TextView
+        android:id="@+id/TextCounter"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="24dp"
+        android:text="@string/count"
+        android:textSize="200dp" />
+
+
+    <!-- Bouton pour incrémenter le compteur -->
+    <Button
+        android:id="@+id/IncrementButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/increment" />
+</LinearLayout>
